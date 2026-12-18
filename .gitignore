@@ -14,3 +14,6 @@ results/*
 
 # Keep results README
 !results/README.md
+
+# macOS
+.DS_Store

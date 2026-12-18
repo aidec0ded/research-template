@@ -20,3 +20,7 @@ uv sync, then the exact commands, with seeds.
 ## Costs
 
 See COSTS.md.
+
+
+## Notes
+After cloning the template repo, rename the package (the src/research_template folder and the name in pyproject.toml).

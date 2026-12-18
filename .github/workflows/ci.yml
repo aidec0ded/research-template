@@ -8,8 +8,8 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6     # check the action's README for the current major version
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2  # no short tags like @v10; use the full version
       - run: uv sync --locked
       - run: uv run ruff check .
       - run: uv run ruff format --check .
