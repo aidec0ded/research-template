@@ -21,6 +21,13 @@ uv sync, then the exact commands, with seeds.
 
 See COSTS.md.
 
-
 ## Notes
-After cloning the template repo, rename the package (the src/research_template folder and the name in pyproject.toml).
+
+After creating a new repo from this template, rename the package:
+
+1. Rename the `src/research_template` folder.
+2. Change `name` in `pyproject.toml`.
+3. Update the import in `tests/test_runlog.py`.
+4. Update the greeting text in the package's `__init__.py`.
+5. Run `uv lock`, and commit the updated `uv.lock` with the rest. CI fails without it.
+6. Run `uv run pre-commit install`. Git hooks aren't copied into new clones.
